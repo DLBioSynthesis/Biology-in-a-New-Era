@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 646" width="1140" height="646" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">The two FSHB loci in 11 lanternfishes</title>
+<desc id="desc">Five species with early stop codons share one branch of a tree inferred from 17 nuclear genes. Each has a weak terminal exon match at A. A splice junction at B is supported in Benthosema pterotum and Gymnoscopelus microlampas.</desc>
+<rect x="0" y="0" width="1140" height="646" fill="#ffffff" rx="0"/>
+<rect x="15" y="94" width="1110" height="210" fill="#fdf2ea" rx="4"/>
+<rect x="15" y="346" width="1110" height="42" fill="#f3f7fa" rx="3"/>
+<rect x="15" y="430" width="1110" height="42" fill="#f3f7fa" rx="3"/>
+<rect x="15" y="514" width="1110" height="42" fill="#f3f7fa" rx="3"/>
+<text x="24" y="32" fill="#173148" font-size="22" text-anchor="start" font-weight="700" font-style="normal">Lanternfishes</text>
+<path d="M24 46 L463 46" stroke="#173148" stroke-width="2" fill="none"/>
+<text x="486" y="32" fill="#a13e20" font-size="22" text-anchor="start" font-weight="700" font-style="normal">A · Ancestral locus</text>
+<path d="M486 46 L811 46" stroke="#a13e20" stroke-width="2" fill="none"/>
+<text x="836" y="32" fill="#006d60" font-size="22" text-anchor="start" font-weight="700" font-style="normal">B · Second locus</text>
+<path d="M836 46 L1115 46" stroke="#006d60" stroke-width="2" fill="none"/>
+<text x="27" y="76" fill="#506577" font-size="17" text-anchor="start" font-weight="400" font-style="normal">UFBoot (%)</text>
+<text x="204" y="76" fill="#506577" font-size="17" text-anchor="start" font-weight="400" font-style="normal">Species</text>
+<text x="539" y="76" fill="#506577" font-size="17" text-anchor="middle" font-weight="400" font-style="normal">First stop</text>
+<text x="611" y="76" fill="#506577" font-size="17" text-anchor="start" font-weight="400" font-style="normal">Terminal exon (bits)</text>
+<text x="897" y="76" fill="#506577" font-size="17" text-anchor="middle" font-weight="400" font-style="normal">Coding span</text>
+<text x="1047" y="76" fill="#506577" font-size="17" text-anchor="middle" font-weight="400" font-style="normal">Intron spanned</text>
+<path d="M473 58 L473 554" stroke="#dce4ea" stroke-width="1" fill="none"/>
+<path d="M824 58 L824 554" stroke="#dce4ea" stroke-width="1" fill="none"/>
+<text x="204" y="121" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Electrona antarctica</text>
+<text x="539" y="121" fill="#a13e20" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">TAG 32</text>
+<rect x="611" y="110" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="110" width="23.01875" height="10" fill="#cc6a42" rx="2"/>
+<text x="808" y="121" fill="#a13e20" font-size="18" text-anchor="end" font-weight="400" font-style="normal">25.4</text>
+<text x="897" y="121" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">142 aa</text>
+<text x="1047" y="120" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<text x="204" y="163" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Protomyctophum bolini</text>
+<text x="539" y="163" fill="#a13e20" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">TAG 52</text>
+<rect x="611" y="152" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="152" width="24.10625" height="10" fill="#cc6a42" rx="2"/>
+<text x="808" y="163" fill="#a13e20" font-size="18" text-anchor="end" font-weight="400" font-style="normal">26.6</text>
+<text x="897" y="163" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">130 aa</text>
+<text x="1047" y="162" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<text x="204" y="205" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Protomyctophum parallelum</text>
+<text x="539" y="205" fill="#a13e20" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">TAG 48</text>
+<rect x="611" y="194" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="194" width="22.021875" height="10" fill="#cc6a42" rx="2"/>
+<text x="808" y="205" fill="#a13e20" font-size="18" text-anchor="end" font-weight="400" font-style="normal">24.3</text>
+<text x="897" y="205" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">129 aa</text>
+<text x="1047" y="204" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<path d="M168 157 L168 199" stroke="#a13e20" stroke-width="2" fill="none"/>
+<path d="M168 157 L187 157" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<path d="M168 199 L187 199" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<text x="164" y="173" fill="#a13e20" font-size="14" text-anchor="end" font-weight="700" font-style="normal">100</text>
+<path d="M134 115 L134 178" stroke="#a13e20" stroke-width="2" fill="none"/>
+<path d="M134 115 L187 115" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<path d="M134 178 L168 178" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<text x="130" y="141.5" fill="#a13e20" font-size="14" text-anchor="end" font-weight="700" font-style="normal">100</text>
+<text x="204" y="247" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Benthosema glaciale</text>
+<text x="539" y="247" fill="#a13e20" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">TGA 15</text>
+<rect x="611" y="236" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="236" width="22.29375" height="10" fill="#cc6a42" rx="2"/>
+<text x="808" y="247" fill="#a13e20" font-size="18" text-anchor="end" font-weight="400" font-style="normal">24.6</text>
+<text x="897" y="247" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">139 aa</text>
+<text x="1047" y="246" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<text x="204" y="289" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Benthosema pterotum</text>
+<text x="539" y="289" fill="#a13e20" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">TGA 14</text>
+<rect x="611" y="278" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="278" width="22.65625" height="10" fill="#cc6a42" rx="2"/>
+<text x="808" y="289" fill="#a13e20" font-size="18" text-anchor="end" font-weight="400" font-style="normal">25.0</text>
+<text x="897" y="289" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">130 aa</text>
+<rect x="986" y="268" width="122" height="30" fill="#d6f2ed" rx="5"/>
+<text x="1047" y="289" fill="#006d60" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">1,821 bp</text>
+<path d="M134 241 L134 283" stroke="#a13e20" stroke-width="2" fill="none"/>
+<path d="M134 241 L187 241" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<path d="M134 283 L187 283" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<text x="130" y="257" fill="#a13e20" font-size="14" text-anchor="end" font-weight="700" font-style="normal">87</text>
+<path d="M100 146.5 L100 262" stroke="#a13e20" stroke-width="2" fill="none"/>
+<path d="M100 146.5 L134 146.5" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<path d="M100 262 L134 262" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<text x="96" y="199.25" fill="#a13e20" font-size="14" text-anchor="end" font-weight="700" font-style="normal">100</text>
+<text x="204" y="331" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Gymnoscopelus braueri</text>
+<text x="539" y="331" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="320" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="320" width="145" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="331" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">160</text>
+<text x="897" y="331" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">132 aa</text>
+<text x="1047" y="330" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<text x="204" y="373" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Gymnoscopelus microlampas</text>
+<text x="539" y="373" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="362" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="362" width="145" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="373" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">160</text>
+<text x="897" y="373" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">132 aa</text>
+<rect x="986" y="352" width="122" height="30" fill="#d6f2ed" rx="5"/>
+<text x="1047" y="373" fill="#006d60" font-size="18" text-anchor="middle" font-weight="700" font-style="normal">2,559 bp</text>
+<path d="M134 325 L134 367" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M134 325 L187 325" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M134 367 L187 367" stroke="#586e7f" stroke-width="2" fill="none"/>
+<text x="130" y="341" fill="#586e7f" font-size="14" text-anchor="end" font-weight="400" font-style="normal">100</text>
+<text x="204" y="415" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Notoscopelus elongatus</text>
+<text x="539" y="415" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="404" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="404" width="109.65625" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="415" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">121</text>
+<text x="897" y="415" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">136 aa</text>
+<text x="1047" y="414" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<path d="M100 346 L100 409" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M100 346 L134 346" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M100 409 L187 409" stroke="#586e7f" stroke-width="2" fill="none"/>
+<text x="96" y="372.5" fill="#586e7f" font-size="14" text-anchor="end" font-weight="400" font-style="normal">100</text>
+<path d="M66 204.25 L66 377.5" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M66 204.25 L100 204.25" stroke="#a13e20" stroke-width="2.4" fill="none"/>
+<path d="M66 377.5 L100 377.5" stroke="#586e7f" stroke-width="2" fill="none"/>
+<text x="62" y="285.875" fill="#586e7f" font-size="14" text-anchor="end" font-weight="400" font-style="normal">59</text>
+<text x="204" y="457" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Nannobrachium achirus</text>
+<text x="539" y="457" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="446" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="446" width="90.08125" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="457" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">99.4</text>
+<text x="897" y="457" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">139 aa</text>
+<text x="1047" y="456" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<text x="204" y="499" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Lampanyctus crocodilus</text>
+<text x="539" y="499" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="488" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="488" width="115.09375" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="499" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">127</text>
+<text x="897" y="499" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">136 aa</text>
+<text x="1047" y="498" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<path d="M100 451 L100 493" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M100 451 L187 451" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M100 493 L187 493" stroke="#586e7f" stroke-width="2" fill="none"/>
+<text x="96" y="467" fill="#586e7f" font-size="14" text-anchor="end" font-weight="400" font-style="normal">100</text>
+<text x="204" y="541" fill="#173148" font-size="19" text-anchor="start" font-weight="400" font-style="italic">Ceratoscopelus maderensis</text>
+<text x="539" y="541" fill="#506577" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">None</text>
+<rect x="611" y="530" width="145" height="10" fill="#e1e7ea" rx="2"/>
+<rect x="611" y="530" width="80.65625" height="10" fill="#537d98" rx="2"/>
+<text x="808" y="541" fill="#173148" font-size="18" text-anchor="end" font-weight="400" font-style="normal">89</text>
+<text x="897" y="541" fill="#173148" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">134 aa</text>
+<text x="1047" y="540" fill="#738591" font-size="18" text-anchor="middle" font-weight="400" font-style="normal">—</text>
+<path d="M66 472 L66 535" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M66 472 L100 472" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M66 535 L187 535" stroke="#586e7f" stroke-width="2" fill="none"/>
+<text x="62" y="498.5" fill="#586e7f" font-size="14" text-anchor="end" font-weight="400" font-style="normal">100</text>
+<path d="M32 290.875 L32 503.5" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M32 290.875 L66 290.875" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M32 503.5 L66 503.5" stroke="#586e7f" stroke-width="2" fill="none"/>
+<path d="M24 566 L1116 566" stroke="#cad7df" stroke-width="1.5" fill="none"/>
+<text x="24" y="594" fill="#506577" font-size="17" text-anchor="start" font-weight="400" font-style="normal">Tree topology from 17 nuclear genes. Stops are numbered from MQ. Bars show the best TBLASTN score excluding self hits.</text>
+<text x="24" y="622" fill="#506577" font-size="17" text-anchor="start" font-weight="400" font-style="normal">Coding spans are predictions. One RNA read spans each highlighted intron. A dash means no junction read is shown.</text>
+</svg>

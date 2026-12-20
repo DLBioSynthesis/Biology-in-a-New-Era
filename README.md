@@ -8,7 +8,7 @@ I’m keeping this research notebook for biological questions I want to return t
 
 ## Results
 
-**The ancestral copy of *FSHB* shows signs of decay in one lanternfish lineage** (2026-12-20). I traced two copies of this reproductive hormone gene by their neighboring genes across 11 lanternfish species. In five species on a single branch of the family tree, the copy at the ancestral site has an early stop in the expected reading frame. The second copy retains an uninterrupted predicted reading frame in all 11. RNA reads support splicing of this second copy both inside and outside the affected group. Did it already have a role before the ancestral copy began to erode?
+**[The ancestral copy of *FSHB* shows signs of decay in one lanternfish lineage](results/2026-12-20-lanternfish-fshb/)** (2026-12-20). I traced two copies of this reproductive hormone gene by their neighboring genes across 11 lanternfish species. In five species on a single branch of the family tree, the copy at the ancestral site has an early stop in the expected reading frame. The second copy retains an uninterrupted predicted reading frame in all 11. RNA reads support splicing of this second copy both inside and outside the affected group. Did it already have a role before the ancestral copy began to erode?
 
 ## Looking again
 
