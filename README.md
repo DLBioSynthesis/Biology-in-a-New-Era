@@ -6,6 +6,10 @@
 
 I’m keeping this research notebook for biological questions I want to return to over the years. A new experiment, a better model, or an observation in a distant branch of life can change how we interpret a familiar result.
 
+## Results
+
+**The ancestral copy of *FSHB* shows signs of decay in one lanternfish lineage** (2026-12-20). I traced two copies of this reproductive hormone gene by their neighboring genes across 11 lanternfish species. In five species on a single branch of the family tree, the copy at the ancestral site has an early stop in the expected reading frame. The second copy retains an uninterrupted predicted reading frame in all 11. RNA reads support splicing of this second copy both inside and outside the affected group. Did it already have a role before the ancestral copy began to erode?
+
 ## Looking again
 
 Imagine finding a substitution at a nearly invariant position in ribosomal RNA. My first question might be, *How does the ribosome tolerate this change?*
